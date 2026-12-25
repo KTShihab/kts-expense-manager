@@ -12,7 +12,7 @@ Add an entry with an amount, a category or source, a note and a date, and hear t
 2. Enter `github.com/KTShihab/kts-expense-manager`
 3. Open the source and install KTS Expense Manager.
 
-After that, updates arrive by themselves: SandFly checks once a day and installs a newer version of the script automatically.
+After that, updates arrive by themselves: SandFly checks installed scripts once a day and, with **Update scripts automatically** on, installs a newer version of this script without asking.
 
 ## Requirements
 
