@@ -19,5 +19,5 @@ After that, updates arrive by themselves: SandFly checks installed scripts once 
 - SandFly script API version 8 or newer.
 - File backups need the files permission and All files access for SandFly. The Google Play build of SandFly cannot write files, so use Share or the clipboard on that build.
 
-**Version:** 1.4
+**Version:** 1.5
 **Author:** Shihab Kt
